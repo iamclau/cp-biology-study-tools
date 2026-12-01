@@ -5,43 +5,45 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Semester 1 Final Study Tool – CP Biology</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#fbf1f5; --accent:#be185d; --accent-d:#8f1146; --accent-l:#fbe3ee; --card:#fff; --ink:#1d2b24; --muted:#5d6e65; --line:#dbe5df;
+  --bg:#f5f6f8; --accent:#334155; --accent-d:#1e293b; --accent-l:#e2e8f0; --card:#fff; --ink:#1d2b24; --muted:#5d6e65; --line:#dbe5df;
   --green:#2f7d4f; --green-d:#225f3b; --green-l:#e3f2e8;
   --blue:#1f5f9e; --blue-l:#e5eff9;
   --red:#b83b32; --red-l:#fbe8e6;
   --gold:#c98a12;
 }
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Nunito,system-ui,sans-serif;font-size:17px;line-height:1.45}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,'Segoe UI',system-ui,-apple-system,sans-serif;font-size:16.5px;line-height:1.5;-webkit-font-smoothing:antialiased}
 button{font:inherit;cursor:pointer}
 .wrap{max-width:1000px;margin:0 auto;padding:20px 18px 60px}
 header.top{display:flex;align-items:center;gap:14px;margin-bottom:6px}
-.badge{background:var(--accent);color:#fff;font-weight:800;border-radius:10px;padding:6px 10px;font-size:14px;letter-spacing:.3px}
+.badge{background:var(--accent);color:#fff;font-weight:700;border-radius:10px;padding:6px 10px;font-size:14px;letter-spacing:.3px}
 h1{font-size:28px;margin:0;line-height:1.15}
 .sub{color:var(--muted);margin:4px 0 22px}
-.prompt{font-size:22px;font-weight:800;margin:10px 0 4px}
+.prompt{font-size:22px;font-weight:700;margin:10px 0 4px}
 .prompt-sub{color:var(--muted);margin:0 0 18px}
-.unit-h{font-size:19px;margin:26px 0 10px;color:var(--accent-d);border-bottom:2px solid var(--accent-l);padding-bottom:6px}
+.unit-h{font-size:18px;font-weight:700;letter-spacing:-.01em;margin:30px 0 12px;color:var(--accent-d);padding:8px 14px;background:var(--accent-l);border-left:5px solid var(--accent);border-radius:8px}
+.unit .topic{border-top:4px solid var(--accent)}
+h1,.topic .t{letter-spacing:-.015em}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
 .topic{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px 16px 14px;text-align:left;display:flex;flex-direction:column;gap:6px;transition:border-color .15s,transform .15s,box-shadow .15s;color:inherit}
 .topic:hover,.topic:focus-visible{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 6px 18px rgba(30,70,45,.12);outline:none}
-.topic .num{font-size:13px;font-weight:800;color:var(--accent)}
-.topic .t{font-size:18px;font-weight:800;line-height:1.2}
+.topic .num{font-size:13px;font-weight:700;color:var(--accent)}
+.topic .t{font-size:18px;font-weight:700;line-height:1.2}
 .topic .b{font-size:14.5px;color:var(--muted)}
 .topic .meta{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;align-items:center;font-size:13.5px;color:var(--muted)}
-.score-pill{font-weight:800;border-radius:999px;padding:2px 10px;font-size:13px}
+.score-pill{font-weight:700;border-radius:999px;padding:2px 10px;font-size:13px}
 .score-pill.good{background:var(--accent-l);color:var(--accent-d)}
 .score-pill.mid{background:#fdf1d8;color:#8a5d06}
 .score-pill.low{background:var(--red-l);color:var(--red)}
 .foot{margin-top:26px;color:var(--muted);font-size:14px}
 /* steps */
 .crumbs{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
-.back{background:none;border:none;color:var(--accent);font-weight:800;padding:6px 0}
+.back{background:none;border:none;color:var(--accent);font-weight:700;padding:6px 0}
 .steps{display:flex;gap:6px;margin-left:auto}
-.step{font-size:13.5px;font-weight:800;border-radius:999px;padding:4px 12px;background:#e7ece9;color:var(--muted)}
+.step{font-size:13.5px;font-weight:700;border-radius:999px;padding:4px 12px;background:#e7ece9;color:var(--muted)}
 .step.on{background:var(--accent);color:#fff}
 .step.done{background:var(--accent-l);color:var(--accent-d)}
 h2{font-size:24px;margin:0 0 4px;line-height:1.2}
@@ -50,7 +52,7 @@ h2{font-size:24px;margin:0 0 4px;line-height:1.2}
 .viewer{background:#16211b;border-radius:14px;padding:10px;position:relative}
 .slide-img{width:100%;aspect-ratio:16/9;object-fit:contain;display:block;border-radius:8px;background:#fff;cursor:zoom-in}
 .vbar{display:flex;align-items:center;gap:10px;margin-top:10px}
-.nav{background:#fff;border:none;border-radius:10px;padding:9px 16px;font-weight:800;color:var(--ink)}
+.nav{background:#fff;border:none;border-radius:10px;padding:9px 16px;font-weight:700;color:var(--ink)}
 .nav:disabled{opacity:.35;cursor:default}
 .count{color:#cfe0d6;font-weight:700;flex:1;text-align:center}
 .thumbs{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 4px}
@@ -58,15 +60,15 @@ h2{font-size:24px;margin:0 0 4px;line-height:1.2}
 .thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .thumb.on{border-color:var(--accent)}
 .go-row{display:flex;justify-content:flex-end;margin-top:16px;gap:10px;flex-wrap:wrap}
-.btn{border:none;border-radius:12px;padding:12px 20px;font-weight:800;font-size:16px}
+.btn{border:none;border-radius:12px;padding:12px 20px;font-weight:700;font-size:16px}
 .btn.primary{background:var(--accent);color:#fff}
 .btn.primary:hover{background:var(--accent-d)}
 .btn.ghost{background:#fff;color:var(--accent);border:2px solid var(--accent)}
 /* quiz */
 .qcard{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:20px}
 .qhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px;flex-wrap:wrap}
-.qnum{font-weight:800;color:var(--muted);font-size:14px}
-.src{font-size:12.5px;font-weight:800;border-radius:999px;padding:3px 10px}
+.qnum{font-weight:700;color:var(--muted);font-size:14px}
+.src{font-size:12.5px;font-weight:700;border-radius:999px;padding:3px 10px}
 .src.sg{background:var(--blue-l);color:var(--blue)}
 .src.ex{background:#eef0ee;color:var(--muted)}
 .progress{height:8px;background:#e6ece8;border-radius:99px;overflow:hidden;margin-bottom:16px}
@@ -77,7 +79,7 @@ h2{font-size:24px;margin:0 0 4px;line-height:1.2}
 .opts{display:flex;flex-direction:column;gap:10px}
 .opt{display:flex;gap:12px;align-items:flex-start;text-align:left;background:#fff;border:2px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--ink);transition:border-color .12s,background .12s}
 .opt:hover:not(:disabled){border-color:var(--accent);background:#f7fbf8}
-.opt .L{flex:0 0 28px;height:28px;border-radius:50%;background:#eef2ef;display:grid;place-items:center;font-weight:800;font-size:14px}
+.opt .L{flex:0 0 28px;height:28px;border-radius:50%;background:#eef2ef;display:grid;place-items:center;font-weight:700;font-size:14px}
 .opt:disabled{cursor:default}
 .opt.right{border-color:var(--accent);background:var(--accent-l)}
 .opt.right .L{background:var(--accent);color:#fff}
@@ -88,17 +90,17 @@ h2{font-size:24px;margin:0 0 4px;line-height:1.2}
 .fb.ok{background:var(--accent-l);border-left:6px solid var(--accent)}
 .fb.no{background:var(--red-l);border-left:6px solid var(--red)}
 .fb b{display:block;font-size:17px;margin-bottom:3px}
-.fb .slide-link{margin-top:8px;background:none;border:none;color:var(--blue);font-weight:800;padding:0;text-decoration:underline}
+.fb .slide-link{margin-top:8px;background:none;border:none;color:var(--blue);font-weight:700;padding:0;text-decoration:underline}
 .mini-slide{margin-top:10px;display:none}
 .mini-slide.show{display:block}
 .mini-slide img{width:100%;max-width:640px;border-radius:8px;border:1px solid var(--line);cursor:zoom-in}
 /* label questions */
 .lab-wrap{position:relative;max-width:640px;margin:0 auto 14px}
 .lab-wrap img{width:100%;display:block;border:1px solid var(--line);border-radius:10px;background:#fff}
-.mk{position:absolute;transform:translate(-50%,-50%);width:32px;height:32px;border-radius:50%;border:3px solid #fff;background:var(--blue);color:#fff;font-weight:800;font-size:15px;box-shadow:0 2px 6px rgba(0,0,0,.3);padding:0}
+.mk{position:absolute;transform:translate(-50%,-50%);width:32px;height:32px;border-radius:50%;border:3px solid #fff;background:var(--blue);color:#fff;font-weight:700;font-size:15px;box-shadow:0 2px 6px rgba(0,0,0,.3);padding:0}
 .mk.sel{background:var(--gold);transform:translate(-50%,-50%) scale(1.15)}
 .mk.ok{background:var(--accent)} .mk.bad{background:var(--red)}
-.mk-tag{position:absolute;transform:translate(20px,-50%);background:#fff;border:2px solid var(--blue);border-radius:8px;padding:1px 7px;font-size:13px;font-weight:800;white-space:nowrap;pointer-events:none;display:none;max-width:45%;overflow:hidden;text-overflow:ellipsis}
+.mk-tag{position:absolute;transform:translate(20px,-50%);background:#fff;border:2px solid var(--blue);border-radius:8px;padding:1px 7px;font-size:13px;font-weight:700;white-space:nowrap;pointer-events:none;display:none;max-width:45%;overflow:hidden;text-overflow:ellipsis}
 .mk-tag.show{display:block}
 .mk-tag.below{transform:translate(-50%,20px)}
 .bank{text-align:center;font-size:15px;margin:0 0 12px;color:var(--muted)}
@@ -108,10 +110,10 @@ h2{font-size:24px;margin:0 0 4px;line-height:1.2}
 .lab-row.sel{border-color:var(--gold)}
 .lab-row.ok{border-color:var(--accent);background:var(--accent-l)}
 .lab-row.bad{border-color:var(--red);background:var(--red-l)}
-.lab-row .n{flex:0 0 26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px}
+.lab-row .n{flex:0 0 26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px}
 .lab-row input{flex:1;min-width:0;border:none;background:transparent;font:inherit;font-size:16px;padding:4px;outline:none}
 .lab-row .u{color:var(--muted);font-size:14px}
-.lab-row .r{font-size:13.5px;font-weight:800;white-space:nowrap}
+.lab-row .r{font-size:13.5px;font-weight:700;white-space:nowrap}
 .lab-row.ok .r{color:var(--accent-d)} .lab-row.bad .r{color:var(--red)}
 .check-row{display:flex;justify-content:flex-end;margin-top:14px}
 .opt.right{border-color:#2f7d4f;background:#e3f2e8}.opt.right .L{background:#2f7d4f;color:#fff}
@@ -120,7 +122,7 @@ h2{font-size:24px;margin:0 0 4px;line-height:1.2}
 .score-pill.good{background:#e3f2e8;color:#225f3b}
 /* results */
 .result{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:26px;text-align:center}
-.big{font-size:56px;font-weight:800;line-height:1;margin:6px 0}
+.big{font-size:56px;font-weight:700;line-height:1;margin:6px 0}
 .result p{color:var(--muted);margin:6px 0 18px}
 .missed{text-align:left;margin:18px 0 6px}
 .missed li{margin-bottom:10px}
@@ -130,7 +132,7 @@ h2{font-size:24px;margin:0 0 4px;line-height:1.2}
 .lb{position:fixed;inset:0;background:rgba(10,16,12,.9);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
 .lb.show{display:flex}
 .lb img{max-width:100%;max-height:100%;border-radius:8px;background:#fff}
-.lb .x{position:absolute;top:12px;right:16px;background:#fff;border:none;border-radius:50%;width:40px;height:40px;font-size:22px;font-weight:800}
+.lb .x{position:absolute;top:12px;right:16px;background:#fff;border:none;border-radius:50%;width:40px;height:40px;font-size:22px;font-weight:700}
 @media (max-width:600px){
   h1{font-size:23px}.prompt{font-size:19px}.steps{margin-left:0}
   .thumb{width:92px}.qtext{font-size:17.5px}
@@ -159,15 +161,13 @@ const esc = t => String(t).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&
 function pillClass(r,t){ const p=r/t; return p>=.85?'good':p>=.6?'mid':'low'; }
 
 function home(){
-  state = {view:'home'};
+  state = {view:'home'}; setUnit(null);
   if(location.hash) history.replaceState(null,'',location.pathname+location.search);
   const scores = loadScores();
   app.innerHTML = `
     <header class="top"><span class="badge">CP Biology</span><h1>Semester 1 Final Study Tool</h1></header>
     <p class="sub">Units 1–4 · Final exam review</p>
-    <div class="prompt">Which topic do you know the LEAST about?</div>
-    <p class="prompt-sub">Review the slides, then answer the questions.</p>
-    ${UNITS.map(u=>`<h2 class="unit-h">${esc(u.title)}</h2><div class="grid">
+    ${UNITS.map(u=>`<section class="unit" style="--accent:${u.c};--accent-d:${u.d};--accent-l:${u.l}"><h2 class="unit-h">${esc(u.title)}</h2><div class="grid">
       ${TOPICS.map((t,i)=>[t,i]).filter(([t])=>t.unit===u.id).map(([t,i])=>{
         const sc = scores[t.id];
         return `<button class="topic" data-id="${t.id}">
@@ -177,7 +177,7 @@ function home(){
           <span class="meta"><span>${t.slides.length} slides · ${t.qs.length} questions</span>
           ${sc?`<span class="score-pill ${pillClass(sc.r,sc.t)}">Best: ${sc.r}/${sc.t}</span>`:''}</span>
         </button>`;}).join('')}
-    </div>`).join('')}
+    </div></section>`).join('')}
     </div>`;
   app.querySelectorAll('.topic').forEach(b=>b.onclick=()=>openTopic(b.dataset.id));
   window.scrollTo(0,0);
@@ -189,8 +189,13 @@ function crumbs(t, step){
     <div class="steps">${lab.map((l,i)=>`<span class="step ${i===step?'on':i<step?'done':''}">${i+1}. ${l}</span>`).join('')}</div></div>`;
 }
 
+function setUnit(uid){
+  const r=document.documentElement.style, u=UNITS.find(x=>x.id===uid);
+  for(const [k,v] of [['--accent',u?u.c:''],['--accent-d',u?u.d:''],['--accent-l',u?u.l:'']]) v?r.setProperty(k,v):r.removeProperty(k);
+}
 function openTopic(id, slideIdx=0){
   const t = TOPICS.find(x=>x.id===id); if(!t) return home();
+  setUnit(t.unit);
   if(!t.slides.length){ if(location.hash !== '#'+id) history.replaceState(null,'','#'+id); return startQuiz(t, t.qs.map((_,k)=>k)); }
   state = {view:'slides', t, i:slideIdx};
   if(location.hash !== '#'+id) history.replaceState(null,'','#'+id);
