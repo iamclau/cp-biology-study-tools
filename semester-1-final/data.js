@@ -241,6 +241,84 @@ const TOPICS = [
 },
 {
 "unit": "u1",
+"id": "graphing",
+"title": "Graphing Data",
+"blurb": "Line vs. bar graphs; which variable goes on which axis",
+"slides": [
+"u1c-10",
+"u1c-11",
+"u1c-12",
+"u1c-14",
+"u1c-16",
+"u1b-17",
+"u1b-18",
+"u1b-19"
+],
+"qs": [
+{
+"q": "A student records plant height every day for two weeks. Which graph is best?",
+"o": [
+"pie chart",
+"pictograph",
+"line graph",
+"bar graph"
+],
+"a": 2,
+"ex": "Change over time → line graph.",
+"s": "u1c-12"
+},
+{
+"q": "The independent variable goes on the:",
+"o": [
+"key",
+"x-axis",
+"y-axis",
+"title"
+],
+"a": 1,
+"ex": "x-axis = independent. y-axis = dependent.",
+"s": "u1c-11"
+},
+{
+"q": "Comparing the number of students who chose each flavor of ice cream is best shown with a:",
+"o": [
+"no graph",
+"line graph",
+"scatter plot",
+"bar graph"
+],
+"a": 3,
+"ex": "Separate categories → bar graph.",
+"s": "u1c-12"
+},
+{
+"q": "On a graph of caffeine concentration vs. pulsation rate, the dependent variable is:",
+"o": [
+"the title",
+"pulsation rate",
+"time of day",
+"caffeine concentration"
+],
+"a": 1,
+"ex": "Pulsation rate is measured → dependent (y-axis).",
+"s": "u1b-19"
+},
+{
+"q": "A bar graph shows sodium in nine sports drinks. Why is a bar graph used?",
+"o": [
+"It shows a trend over time",
+"It shows parts of a whole",
+"It compares separate categories",
+"It shows a continuous change"
+],
+"a": 2,
+"ex": "Separate drinks = categories → bar graph.",
+"s": "u1c-12"
+}
+]
+},
+{
+"unit": "u1",
 "id": "metric",
 "title": "Measurement & Conversions",
 "blurb": "Metric prefixes, converting units, reading a ruler",
@@ -260,12 +338,12 @@ const TOPICS = [
 {
 "q": "Convert 0.75 km to centimeters.",
 "o": [
+"7,500 cm",
 "75 cm",
 "75,000 cm",
-"7,500 cm",
 "750 cm"
 ],
-"a": 1,
+"a": 2,
 "ex": "0.75 × 100,000 = 75,000 cm.",
 "s": "u1a-07"
 },
@@ -273,9 +351,9 @@ const TOPICS = [
 "q": "Convert 2,500 mg to grams.",
 "o": [
 "2.5 g",
-"2,500,000 g",
 "25 g",
-"0.25 g"
+"0.25 g",
+"2,500,000 g"
 ],
 "a": 0,
 "ex": "÷ 1,000.",
@@ -284,36 +362,36 @@ const TOPICS = [
 {
 "q": "Convert 645 cm to km.",
 "o": [
-"645,000",
-"0.000645",
 "0.00645",
+"0.000645",
+"645,000",
 "6,450"
 ],
-"a": 2,
+"a": 0,
 "ex": "÷ 100,000.",
 "s": "u1a-07"
 },
 {
 "q": "Convert 1,600 mm to feet (1 m = 3.28 ft).",
 "o": [
-"1,600",
-"525",
 "768",
-"5.25"
+"5.25",
+"525",
+"1,600"
 ],
-"a": 3,
+"a": 1,
 "ex": "1.6 m × 3.28 = 5.25 ft.",
 "s": "u1a-08"
 },
 {
 "q": "What value is the arrow pointing to?",
 "o": [
-"38 mm",
-"23.0 mm",
+"23.50 mm",
 "23.5 mm",
-"23.50 mm"
+"23.0 mm",
+"38 mm"
 ],
-"a": 2,
+"a": 1,
 "ex": "Estimate one place past the smallest mark.",
 "s": "u1a-04",
 "fig": "fig2"
@@ -359,6 +437,239 @@ const TOPICS = [
 },
 {
 "unit": "u1",
+"id": "sci-notation",
+"title": "Scientific Notation",
+"blurb": "Writing large and small numbers in scientific notation and back",
+"slides": [
+"u1a-17",
+"u1a-18",
+"u1b-03"
+],
+"qs": [
+{
+"q": "Which number is written in correct scientific notation?",
+"o": [
+"45 × 10³",
+"4.5 × 10⁴",
+"45,000 × 10⁰",
+"0.45 × 10⁵"
+],
+"a": 1,
+"ex": "The first number must be between 1 and 10.",
+"s": "u1a-17"
+},
+{
+"q": "Write 0.0000725 in scientific notation.",
+"o": [
+"7.25 × 10⁵",
+"7.25 × 10⁻⁵",
+"72.5 × 10⁻⁶",
+"0.725 × 10⁻⁴"
+],
+"a": 1,
+"ex": "Decimal moves 5 places right → 10⁻⁵.",
+"s": "u1a-17"
+},
+{
+"q": "Write 6.4 × 10⁵ in standard form.",
+"o": [
+"6,400,000",
+"640,000",
+"0.000064",
+"64,000"
+],
+"a": 1,
+"ex": "Move the decimal 5 places right → 640,000.",
+"s": "u1a-17"
+},
+{
+"q": "Convert 450,000 to scientific notation.",
+"o": [
+"45 × 10⁴",
+"4.5 × 10⁵",
+"4.5 × 10⁻⁵",
+"450 × 10³"
+],
+"a": 1,
+"ex": "Decimal moves 5 places left → 10⁵.",
+"s": "u1a-18"
+},
+{
+"q": "7.6 × 10⁻⁴ written in standard form is:",
+"o": [
+"7,600",
+"0.0076",
+"0.00076",
+"76,000"
+],
+"a": 2,
+"ex": "Negative exponent → small number. 0.00076.",
+"s": "u1a-17"
+}
+]
+},
+{
+"unit": "u1",
+"id": "data-analysis",
+"title": "Mean, Median, Mode & Range",
+"blurb": "Calculating and reading data from tables",
+"slides": [
+"u1a-11",
+"u1a-12",
+"u1a-13",
+"u1a-15",
+"u1a-14",
+"u1a-16",
+"u1b-02"
+],
+"qs": [
+{
+"q": "What is the mode of 4, 6, 6, 6, 7, 9?",
+"o": [
+"4",
+"6",
+"7",
+"9"
+],
+"a": 1,
+"ex": "Mode = most common number.",
+"s": "u1a-13"
+},
+{
+"q": "What is the range of 3, 5, 8, 12, 12?",
+"o": [
+"7",
+"8",
+"9",
+"12"
+],
+"a": 2,
+"ex": "Range = highest − lowest. 12 − 3 = 9.",
+"s": "u1a-15"
+},
+{
+"q": "What is the mean of 4, 6, 7, 7, 8, 10?",
+"o": [
+"6",
+"7",
+"7.5",
+"8"
+],
+"a": 1,
+"ex": "42 ÷ 6 = 7.",
+"s": "u1a-11"
+},
+{
+"q": "What is the median of 4, 6, 7, 7, 8, 10?",
+"o": [
+"6",
+"6.5",
+"7",
+"7.5"
+],
+"a": 2,
+"ex": "Middle two numbers are 7 and 7 → 7.",
+"s": "u1a-12"
+},
+{
+"q": "What is the median of 9, 3, 1, 8, 3, 6?",
+"o": [
+"3",
+"4.5",
+"5",
+"6"
+],
+"a": 1,
+"ex": "Order: 1, 3, 3, 6, 8, 9. Middle two: (3 + 6) ÷ 2 = 4.5.",
+"s": "u1a-12"
+},
+{
+"q": "True or false: the median is the average of a set of numbers.",
+"o": [
+"True",
+"False"
+],
+"a": 1,
+"ex": "Mean = average. Median = middle value.",
+"s": "u1a-12"
+}
+]
+},
+{
+"unit": "u1",
+"id": "accuracy",
+"title": "Accuracy vs. Precision",
+"blurb": "How close to the true value vs. how close to each other",
+"slides": [
+"u1c-06",
+"u1c-07",
+"u1c-09"
+],
+"qs": [
+{
+"q": "Precision describes:",
+"o": [
+"how close a measurement is to the accepted value",
+"whether a measurement uses metric units",
+"how close repeated measurements are to one another",
+"whether data support a hypothesis"
+],
+"a": 2,
+"ex": "Precision = close to each other. Accuracy = close to the true value.",
+"s": "u1c-06"
+},
+{
+"q": "Accuracy describes:",
+"o": [
+"the tool used",
+"how many decimal places it has",
+"how close a measurement is to the true value",
+"how close measurements are to each other"
+],
+"a": 2,
+"ex": "Accuracy = close to the true / accepted value.",
+"s": "u1c-06"
+},
+{
+"q": "A student measures 15.1, 15.2, 15.1, 15.2 g. The accepted value is 19.0 g. The data are:",
+"o": [
+"accurate, not precise",
+"neither",
+"accurate and precise",
+"precise, not accurate"
+],
+"a": 3,
+"ex": "Close to each other (precise) but far from 19.0 (not accurate).",
+"s": "u1c-07"
+},
+{
+"q": "Darts land in a tight group far from the bullseye. This is:",
+"o": [
+"precise, not accurate",
+"accurate, not precise",
+"accurate and precise",
+"neither"
+],
+"a": 0,
+"ex": "Tight group = precise. Off-center = not accurate.",
+"s": "u1c-09"
+},
+{
+"q": "Hits are scattered far apart and away from the center. The data are:",
+"o": [
+"accurate",
+"precise",
+"neither accurate nor precise",
+"accurate and precise"
+],
+"a": 2,
+"ex": "Not close together and not on target → neither.",
+"s": "u1c-09"
+}
+]
+},
+{
+"unit": "u1",
 "id": "tools",
 "title": "Lab Tools",
 "blurb": "Graduated cylinder, beaker, balance and other lab equipment",
@@ -375,24 +686,24 @@ const TOPICS = [
 {
 "q": "Which tool measures the volume of a liquid most accurately?",
 "o": [
-"graduated cylinder",
 "beaker",
-"test tube",
-"watch glass"
+"watch glass",
+"graduated cylinder",
+"test tube"
 ],
-"a": 0,
+"a": 2,
 "ex": "Graduated cylinder.",
 "s": "u1c-04"
 },
 {
 "q": "What instrument is shown in Figure 1?",
 "o": [
-"watch glass",
-"pipette",
 "graduated cylinder",
+"pipette",
+"watch glass",
 "test tube"
 ],
-"a": 2,
+"a": 0,
 "ex": "Marked mL scale, tall and narrow.",
 "s": "u1c-04",
 "fig": "fig1"
@@ -400,24 +711,24 @@ const TOPICS = [
 {
 "q": "Which tool measures mass?",
 "o": [
-"beaker",
 "balance",
-"ruler",
-"graduated cylinder"
+"graduated cylinder",
+"beaker",
+"ruler"
 ],
-"a": 1,
+"a": 0,
 "ex": "Balance.",
 "s": "u1c-03"
 },
 {
 "q": "Liquid volume is read at the",
 "o": [
-"side of the glass",
 "top of the meniscus",
-"bottom of the meniscus",
-"rim of the cylinder"
+"side of the glass",
+"rim of the cylinder",
+"bottom of the meniscus"
 ],
-"a": 2,
+"a": 3,
 "ex": "Bottom of the curve, at eye level.",
 "s": "u1c-04"
 }
@@ -437,36 +748,36 @@ const TOPICS = [
 {
 "q": "Which is NOT a characteristic of all living things?",
 "o": [
-"made of cells",
-"move from place to place",
+"reproduce",
 "respond to the environment",
-"reproduce"
+"move from place to place",
+"made of cells"
 ],
-"a": 1,
+"a": 2,
 "ex": "Plants are alive but don't move around.",
 "s": "u2-02"
 },
 {
 "q": "Which is NOT shared by all living things?",
 "o": [
-"response to the environment",
-"ability to move",
 "growth and development",
-"reproduction"
+"reproduction",
+"response to the environment",
+"ability to move"
 ],
-"a": 1,
+"a": 3,
 "ex": "Movement is not required.",
 "s": "u2-02"
 },
 {
 "q": "Figure 5 shows which characteristic of living things?",
 "o": [
-"obtain energy",
-"reproduce",
+"grow and develop",
 "made of cells",
-"grow and develop"
+"obtain energy",
+"reproduce"
 ],
-"a": 3,
+"a": 0,
 "ex": "Seed → adult plant.",
 "s": "u2-03",
 "fig": "fig5"
@@ -475,13 +786,173 @@ const TOPICS = [
 "q": "Members of the same species can",
 "o": [
 "have identical genes",
-"only live on different islands",
 "never interbreed",
-"mate and produce fertile offspring"
+"mate and produce fertile offspring",
+"only live on different islands"
 ],
-"a": 3,
+"a": 2,
 "ex": "Species definition.",
 "s": "u2-20"
+}
+]
+},
+{
+"unit": "u2",
+"id": "cells",
+"title": "Cell Types & Getting Food",
+"blurb": "Prokaryotic vs. eukaryotic; autotroph vs. heterotroph",
+"slides": [
+"u2-11",
+"u2-13",
+"u2-17"
+],
+"qs": [
+{
+"q": "Prokaryotic cells:",
+"o": [
+"have a nucleus and membrane-bound organelles",
+"are only found in animals",
+"are always multicellular",
+"have no nucleus and no membrane-bound organelles"
+],
+"a": 3,
+"ex": "Prokaryote = no nucleus (Bacteria, Archaea).",
+"s": "u2-13"
+},
+{
+"q": "A mushroom absorbs nutrients from a decaying log. The mushroom is:",
+"o": [
+"a heterotroph",
+"a producer",
+"a prokaryote",
+"an autotroph"
+],
+"a": 0,
+"ex": "Heterotroph = gets food from other organisms.",
+"s": "u2-17"
+},
+{
+"q": "An organism that makes its own food is:",
+"o": [
+"an autotroph",
+"a heterotroph",
+"a parasite",
+"a decomposer"
+],
+"a": 0,
+"ex": "Autotroph = makes its own food.",
+"s": "u2-18"
+},
+{
+"q": "A heterotroph is an organism that:",
+"o": [
+"cannot make peptidoglycan",
+"can make its own food",
+"can make peptidoglycan",
+"cannot make its own food"
+],
+"a": 3,
+"ex": "Heterotroph = must eat other organisms.",
+"s": "u2-17"
+},
+{
+"q": "True or false: protists are eukaryotes.",
+"o": [
+"True",
+"False"
+],
+"a": 0,
+"ex": "Protists have a nucleus → eukaryotes.",
+"s": "u2-16"
+}
+]
+},
+{
+"unit": "u2",
+"id": "history",
+"title": "History of Classification",
+"blurb": "Aristotle, John Ray and Linnaeus; why we classify",
+"slides": [
+"u2-04",
+"u2-21",
+"u2-22",
+"u2-25",
+"u2-26",
+"u2-27",
+"u2-28"
+],
+"qs": [
+{
+"q": "Who first divided organisms into plants and animals and then grouped them by habitat?",
+"o": [
+"Linnaeus",
+"Ray",
+"Aristotle",
+"Darwin"
+],
+"a": 2,
+"ex": "Aristotle: plants/animals, then land, sea, air.",
+"s": "u2-25"
+},
+{
+"q": "Linnaeus is known for:",
+"o": [
+"grouping organisms by habitat",
+"discovering cells",
+"binomial nomenclature (two-word names)",
+"the theory of evolution"
+],
+"a": 2,
+"ex": "Linnaeus = binomial nomenclature, father of taxonomy.",
+"s": "u2-27"
+},
+{
+"q": "Why are scientific names written in Latin?",
+"o": [
+"It is shorter",
+"Only scientists in Italy name organisms",
+"Latin is universal and unchanging",
+"It is the newest language"
+],
+"a": 2,
+"ex": "Latin doesn't change, and scientists everywhere use it.",
+"s": "u2-24"
+},
+{
+"q": "Classification is also known as:",
+"o": [
+"ecology",
+"genetics",
+"anatomy",
+"taxonomy"
+],
+"a": 3,
+"ex": "Taxonomy = classifying and naming organisms.",
+"s": "u2-21"
+},
+{
+"q": "Taxonomy is:",
+"o": [
+"the scientific study of how living things are classified",
+"how geologists classify rocks",
+"watching an organism's behavior",
+"the name of Aristotle's system"
+],
+"a": 0,
+"ex": "Taxonomy = classifying living things.",
+"s": "u2-21"
+},
+{
+"q": "Early classification systems were based mainly on:",
+"o": [
+"visible similarities and differences",
+"RNA similarities",
+"extinct organisms",
+"DNA similarities"
+],
+"a": 0,
+"ex": "Before DNA, scientists used what they could see.",
+"s": "u2-25"
 }
 ]
 },
@@ -507,20 +978,20 @@ const TOPICS = [
 "q": "Which list goes from broadest to most specific?",
 "o": [
 "kingdom, phylum, order, class, family, genus, species",
-"kingdom, phylum, class, order, family, genus, species",
 "species, genus, family, order, class, phylum, kingdom",
-"genus, species, kingdom, phylum, class, order, family"
+"genus, species, kingdom, phylum, class, order, family",
+"kingdom, phylum, class, order, family, genus, species"
 ],
-"a": 1,
+"a": 3,
 "ex": "King Phillip Came Over For Good Spaghetti.",
 "s": "u2-08"
 },
 {
 "q": "A genus is made up of several closely related",
 "o": [
+"families",
 "orders",
 "phyla",
-"families",
 "species"
 ],
 "a": 3,
@@ -530,24 +1001,24 @@ const TOPICS = [
 {
 "q": "The two highest taxa in the Linnaean system are",
 "o": [
-"kingdom and order",
 "phylum and kingdom",
 "genus and kingdom",
-"class and phylum"
+"class and phylum",
+"kingdom and order"
 ],
-"a": 1,
+"a": 0,
 "ex": "Kingdom, then phylum.",
 "s": "u2-08"
 },
 {
 "q": "Which lists taxa from most specific to most general?",
 "o": [
-"genus, family, order, class, phylum",
-"family, genus, class, order, phylum",
 "family, genus, order, phylum, class",
-"genus, family, class, order, phylum"
+"genus, family, order, class, phylum",
+"genus, family, class, order, phylum",
+"family, genus, class, order, phylum"
 ],
-"a": 0,
+"a": 1,
 "ex": "Reverse of KPCOFGS.",
 "s": "u2-08"
 }
@@ -571,12 +1042,12 @@ const TOPICS = [
 {
 "q": "Which scientific name is written correctly?",
 "o": [
+"ursus arctos",
 "Ursus arctos",
 "URSUS arctos",
-"ursus arctos",
 "Ursus Arctos"
 ],
-"a": 0,
+"a": 1,
 "ex": "Genus capitalized, species lowercase, italic.",
 "s": "u2-05"
 },
@@ -595,24 +1066,24 @@ const TOPICS = [
 {
 "q": "Giving every organism one universal two-part name is called",
 "o": [
-"binomial nomenclature",
-"the three domains",
 "cladistics",
-"traditional classification"
+"traditional classification",
+"binomial nomenclature",
+"the three domains"
 ],
-"a": 0,
+"a": 2,
 "ex": "Linnaeus.",
 "s": "u2-05"
 },
 {
 "q": "In binomial nomenclature, which part is capitalized?",
 "o": [
-"genus only",
 "both",
+"genus only",
 "species only",
 "neither"
 ],
-"a": 0,
+"a": 1,
 "ex": "Genus only.",
 "s": "u2-06"
 }
@@ -640,47 +1111,47 @@ const TOPICS = [
 "q": "Which is NOT one of the three domains?",
 "o": [
 "Bacteria",
-"Archaea",
 "Prokarya",
-"Eukarya"
+"Eukarya",
+"Archaea"
 ],
-"a": 2,
+"a": 1,
 "ex": "No domain Prokarya.",
 "s": "u2-10"
 },
 {
 "q": "Mostly microscopic, single-celled eukaryotes, many in colonies, some photosynthesize. Kingdom?",
 "o": [
+"Plantae",
 "Protista",
 "Eubacteria",
-"Fungi",
-"Plantae"
+"Fungi"
 ],
-"a": 0,
+"a": 1,
 "ex": "Protists.",
 "s": "u2-16"
 },
 {
 "q": "Multicellular heterotrophs with chitin cell walls that absorb food belong to kingdom",
 "o": [
-"Fungi",
 "Protista",
+"Plantae",
 "Animalia",
-"Plantae"
+"Fungi"
 ],
-"a": 0,
+"a": 3,
 "ex": "Fungi.",
 "s": "u2-17"
 },
 {
 "q": "All organisms whose cells have a nucleus belong to domain",
 "o": [
+"Archaea",
 "Protista",
 "Eukarya",
-"Bacteria",
-"Archaea"
+"Bacteria"
 ],
-"a": 1,
+"a": 2,
 "ex": "Eukarya = nucleus.",
 "s": "u2-15"
 }
@@ -705,12 +1176,12 @@ const TOPICS = [
 {
 "q": "A dichotomous key identifies organisms by",
 "o": [
-"comparing DNA",
-"color only",
+"two choices at each step",
 "alphabetical order",
-"two choices at each step"
+"comparing DNA",
+"color only"
 ],
-"a": 3,
+"a": 0,
 "ex": "Di = two.",
 "s": "u2-07"
 },
@@ -730,12 +1201,12 @@ const TOPICS = [
 {
 "q": "In Figure 4, which two are most closely related?",
 "o": [
-"raccoon and giant panda",
-"raccoon and red panda",
 "spectacled bear and red panda",
-"brown bear and dog"
+"brown bear and dog",
+"raccoon and giant panda",
+"raccoon and red panda"
 ],
-"a": 1,
+"a": 3,
 "ex": "They share the ringed-tail branch.",
 "s": "u3e-04",
 "fig": "fig4"
@@ -744,11 +1215,11 @@ const TOPICS = [
 "q": "In Figure 4, which traits does the giant panda have?",
 "o": [
 "large body only",
-"fur, ear structure and large body",
 "fur only",
+"fur, ear structure and large body",
 "ringed tail"
 ],
-"a": 1,
+"a": 2,
 "ex": "All marks below its branch.",
 "s": "u3e-04",
 "fig": "fig4"
@@ -756,12 +1227,12 @@ const TOPICS = [
 {
 "q": "Use Figure 7. Is the giant panda more closely related to the red panda or the brown bear?",
 "o": [
+"brown bear",
 "red panda",
-"equally related",
 "neither",
-"brown bear"
+"equally related"
 ],
-"a": 3,
+"a": 0,
 "ex": "Giant panda and brown bear share trait B (large body).",
 "s": "u3e-04",
 "fig": "sg3"
@@ -770,14 +1241,163 @@ const TOPICS = [
 "q": "In Figure 7, which animal is the outgroup?",
 "o": [
 "brown bear",
-"raccoon",
 "giant panda",
-"dog"
+"dog",
+"raccoon"
 ],
-"a": 3,
+"a": 2,
 "ex": "Branches off first.",
 "s": "u3e-04",
 "fig": "sg3"
+}
+]
+},
+{
+"unit": "u3",
+"id": "terms",
+"title": "Evolution Vocabulary",
+"blurb": "Evolution, adaptation, fitness, extinct; macroevolution vs. microevolution",
+"slides": [
+"u3a-20",
+"u3a-27",
+"u3c-01",
+"u3c-02"
+],
+"qs": [
+{
+"q": "Which is an example of macroevolution?",
+"o": [
+"Over millions of years, land mammals give rise to many new whale species",
+"Fur-color allele frequency changes over ten generations",
+"Average beak depth in a finch population increases after a drought",
+"Mosquitoes become resistant to a pesticide"
+],
+"a": 0,
+"ex": "Macro = long time scale, new species. Micro = small changes in a population.",
+"s": "u3c-01"
+},
+{
+"q": "The last Tasmanian tiger died in 1936, and none remain. The species is:",
+"o": [
+"extinct",
+"endangered",
+"fossilized",
+"vestigial"
+],
+"a": 0,
+"ex": "Extinct = no living members.",
+"s": "u3c-01"
+},
+{
+"q": "A cactus has thick, waxy skin that reduces water loss. This is:",
+"o": [
+"a variation",
+"an adaptation",
+"a homologous structure",
+"a vestigial structure"
+],
+"a": 1,
+"ex": "Adaptation = inherited trait that increases survival.",
+"s": "u3a-27"
+},
+{
+"q": "Ants become resistant to a poison over 15 generations. This is:",
+"o": [
+"macroevolution",
+"microevolution"
+],
+"a": 1,
+"ex": "Small change within one population → micro.",
+"s": "u3c-02"
+},
+{
+"q": "A feature that helps an organism survive better in its environment is a(n):",
+"o": [
+"adaptation",
+"vestigial structure",
+"homologous structure",
+"variation"
+],
+"a": 0,
+"ex": "Adaptation.",
+"s": "u3a-27"
+}
+]
+},
+{
+"unit": "u3",
+"id": "lamarck",
+"title": "Lamarck",
+"blurb": "Use and disuse, inheritance of acquired traits",
+"slides": [
+"u3a-05",
+"u3a-06",
+"u3a-07",
+"u3a-08",
+"u3a-09",
+"u3a-10",
+"u3a-11"
+],
+"qs": [
+{
+"q": "Which idea is Lamarck's?",
+"o": [
+"Body parts change by use and disuse, and the changes are inherited",
+"More offspring are born than survive",
+"Breeders choose traits",
+"Small populations evolve by chance"
+],
+"a": 0,
+"ex": "Acquired traits.",
+"s": "u3a-06"
+},
+{
+"q": "Flies had wings clipped for 45 generations; the next generation had normal wings. This argues against",
+"o": [
+"survival of the fittest",
+"inheritance of acquired characteristics",
+"variation",
+"natural selection"
+],
+"a": 1,
+"ex": "Clipped wings are not inherited.",
+"s": "u3a-09"
+},
+{
+"q": "Lamarck's major idea was that",
+"o": [
+"small populations evolve slower",
+"body structures change with the organism's actions",
+"survival of the fittest causes change",
+"artificial selection drives evolution"
+],
+"a": 1,
+"ex": "Use and disuse.",
+"s": "u3a-07"
+},
+{
+"q": "Lamarck's \"law of use and disuse\" says:",
+"o": [
+"DNA changes randomly",
+"used body parts get stronger; unused parts deteriorate",
+"species never change",
+"only the fittest survive"
+],
+"a": 1,
+"ex": "Use → stronger. Disuse → deteriorates.",
+"s": "u3a-06"
+},
+{
+"q": "A cat's tail is bent in an accident and stays crooked. Which is true?",
+"o": [
+"Its kittens will inherit the crooked tail",
+"Its kittens will not inherit the crooked tail",
+"The cat evolved by punctuated equilibrium",
+"The cat is now a new species"
+],
+"a": 1,
+"ex": "An injury is acquired — it isn't in the DNA.",
+"s": "u3a-11"
 }
 ]
 },
@@ -799,8 +1419,8 @@ const TOPICS = [
 "o": [
 "beak size and shape",
 "claw curve",
-"wing length",
-"feather color"
+"feather color",
+"wing length"
 ],
 "a": 0,
 "ex": "Beaks match food.",
@@ -809,36 +1429,36 @@ const TOPICS = [
 {
 "q": "After seeing finches and tortoises on different islands, Darwin wondered whether",
 "o": [
+"all tortoises were identical",
 "finches and tortoises shared an ancestor",
-"species on different islands came from one species",
 "all birds were finches",
-"all tortoises were identical"
+"species on different islands came from one species"
 ],
-"a": 1,
+"a": 3,
 "ex": "Common ancestry.",
 "s": "u3a-14"
 },
 {
 "q": "Darwin noticed that many organisms were well suited to",
 "o": [
-"surviving in their environments",
 "swimming to the islands",
+"surviving in their environments",
 "feeding humans",
 "becoming fossils"
 ],
-"a": 0,
+"a": 1,
 "ex": "Adaptation.",
 "s": "u3a-14"
 },
 {
 "q": "Use Figure 8. Average beak depth went from 9.4 mm to 9.9 mm after the drought. Percent change?",
 "o": [
-"about 5.3%",
 "about 9.9%",
 "about 0.5%",
+"about 5.3%",
 "about 53%"
 ],
-"a": 0,
+"a": 2,
 "ex": "(9.9 − 9.4) ÷ 9.4 × 100 = 5.3%.",
 "s": "u3a-16",
 "fig": "sg4"
@@ -847,11 +1467,11 @@ const TOPICS = [
 "q": "Why did average beak depth increase after the drought?",
 "o": [
 "All birds survived equally",
-"Small seeds made beaks grow",
 "Birds stretched their beaks",
-"Birds with deeper beaks cracked hard seeds, survived and passed the trait on"
+"Birds with deeper beaks cracked hard seeds, survived and passed the trait on",
+"Small seeds made beaks grow"
 ],
-"a": 3,
+"a": 2,
 "ex": "Natural selection.",
 "s": "u3a-21",
 "fig": "sg4"
@@ -878,24 +1498,24 @@ const TOPICS = [
 {
 "q": "Each is needed for natural selection EXCEPT",
 "o": [
-"fitness varies",
 "a very large population",
-"more offspring than can survive",
-"heritable variation"
+"heritable variation",
+"fitness varies",
+"more offspring than can survive"
 ],
-"a": 1,
+"a": 0,
 "ex": "Size is not required.",
 "s": "u3a-21"
 },
 {
 "q": "Darwin's 'fitness' means an organism's",
 "o": [
+"strength",
 "body size",
 "ability to survive and reproduce",
-"strength",
 "running speed"
 ],
-"a": 1,
+"a": 2,
 "ex": "Survive + reproduce.",
 "s": "u3a-23"
 },
@@ -903,43 +1523,43 @@ const TOPICS = [
 "q": "Which is part of Darwin's theory?",
 "o": [
 "Offspring number has nothing to do with fitness",
-"More offspring are produced than can survive",
 "Acquired traits cause evolution",
+"More offspring are produced than can survive",
 "The fittest are always largest"
 ],
-"a": 1,
+"a": 2,
 "ex": "Overproduction.",
 "s": "u3a-21"
 },
 {
 "q": "Individuals most likely to survive have",
 "o": [
-"the most offspring",
-"traits breeders like",
+"variations best suited to the environment",
 "traits parents acquired",
-"variations best suited to the environment"
+"traits breeders like",
+"the most offspring"
 ],
-"a": 3,
+"a": 0,
 "ex": "Survival of the fittest.",
 "s": "u3a-24"
 },
 {
 "q": "The result of natural selection is",
 "o": [
-"changes in inherited traits of a population over time",
-"natural variation",
 "unrelated species in different places",
-"the struggle for existence"
+"natural variation",
+"the struggle for existence",
+"changes in inherited traits of a population over time"
 ],
-"a": 0,
+"a": 3,
 "ex": "Evolution.",
 "s": "u3a-26"
 },
 {
 "q": "A mutation gives some lizards a new skin color. Whether it spreads depends on",
 "o": [
-"how many other alleles exist",
 "how many phenotypes exist",
+"how many other alleles exist",
 "whether humans caused it",
 "whether it makes them more fit"
 ],
@@ -950,12 +1570,12 @@ const TOPICS = [
 {
 "q": "Members of a population that live long enough to reproduce are",
 "o": [
+"the best adapted to their environment",
 "the ones with fewest offspring",
 "passing on acquired traits",
-"the best adapted to their environment",
 "passing on unfavorable traits"
 ],
-"a": 2,
+"a": 0,
 "ex": "Selection.",
 "s": "u3a-24"
 }
@@ -963,54 +1583,107 @@ const TOPICS = [
 },
 {
 "unit": "u3",
-"id": "lamarck",
-"title": "Lamarck",
-"blurb": "Use and disuse, inheritance of acquired traits",
+"id": "selection",
+"title": "Types of Selection",
+"blurb": "Directional, stabilizing, disruptive; artificial and sexual selection; genetic drift",
 "slides": [
-"u3a-05",
-"u3a-06",
-"u3a-07",
-"u3a-08",
-"u3a-09",
-"u3a-10",
-"u3a-11"
+"u3d-02",
+"u3d-03",
+"u3d-04",
+"u3d-05",
+"u3d-07",
+"u3d-08",
+"u3d-09",
+"u3d-10",
+"u3d-11",
+"u3d-12",
+"u3f-02",
+"u3f-03",
+"u3f-04",
+"u3f-05"
 ],
 "qs": [
 {
-"q": "Which idea is Lamarck's?",
+"q": "After a drought, finches with deeper beaks survive because they can crack large, hard seeds. This is:",
 "o": [
-"Body parts change by use and disuse, and the changes are inherited",
-"More offspring are born than survive",
-"Small populations evolve by chance",
-"Breeders choose traits"
-],
-"a": 0,
-"ex": "Acquired traits.",
-"s": "u3a-06"
-},
-{
-"q": "Flies had wings clipped for 45 generations; the next generation had normal wings. This argues against",
-"o": [
-"survival of the fittest",
-"natural selection",
-"variation",
-"inheritance of acquired characteristics"
+"disruptive selection",
+"genetic drift",
+"stabilizing selection",
+"directional selection"
 ],
 "a": 3,
-"ex": "Clipped wings are not inherited.",
-"s": "u3a-09"
+"ex": "One extreme favored → directional. The next generation's average beak is deeper.",
+"s": "u3d-02"
 },
 {
-"q": "Lamarck's major idea was that",
+"q": "Very small and very large babies have lower survival, so medium birth weights are most common. This is:",
 "o": [
-"artificial selection drives evolution",
-"small populations evolve slower",
-"body structures change with the organism's actions",
-"survival of the fittest causes change"
+"disruptive",
+"directional",
+"sexual",
+"stabilizing"
+],
+"a": 3,
+"ex": "Average favored → stabilizing.",
+"s": "u3d-05"
+},
+{
+"q": "On light sand with dark rocks, light and dark mice survive but medium mice are eaten. This is:",
+"o": [
+"directional",
+"artificial",
+"stabilizing",
+"disruptive"
+],
+"a": 3,
+"ex": "Both extremes favored → disruptive.",
+"s": "u3d-08"
+},
+{
+"q": "Farmers breed only the cows that produce the most milk. This is:",
+"o": [
+"sexual selection",
+"genetic drift",
+"natural selection",
+"artificial selection"
+],
+"a": 3,
+"ex": "Humans choose the traits → artificial selection."
+},
+{
+"q": "A male frigatebird inflates a red throat pouch to attract females. This is:",
+"o": [
+"sexual selection",
+"stabilizing selection",
+"artificial selection",
+"genetic drift"
+],
+"a": 0,
+"ex": "Traits that attract mates → sexual selection."
+},
+{
+"q": "A disaster suddenly shrinks a population, and the survivors are chosen by luck. This is the:",
+"o": [
+"sexual selection",
+"founder effect",
+"directional effect",
+"bottleneck effect"
+],
+"a": 3,
+"ex": "Bottleneck = disaster shrinks the population.",
+"s": "u3f-03"
+},
+{
+"q": "A small group leaves to start a new population on an island, carrying only some of the alleles. This is the:",
+"o": [
+"stabilizing effect",
+"punctuated equilibrium",
+"founder effect",
+"bottleneck effect"
 ],
 "a": 2,
-"ex": "Use and disuse.",
-"s": "u3a-07"
+"ex": "Founder effect.",
+"s": "u3f-04"
 }
 ]
 },
@@ -1040,12 +1713,12 @@ const TOPICS = [
 {
 "q": "The allele for dark fur in mice rises from 15% to 35%. The population is",
 "o": [
-"not evolving",
-"shrinking",
 "growing",
-"evolving"
+"not evolving",
+"evolving",
+"shrinking"
 ],
-"a": 3,
+"a": 2,
 "ex": "Allele frequency change = evolution.",
 "s": "u3d-02"
 },
@@ -1053,8 +1726,8 @@ const TOPICS = [
 "q": "In genetic drift, allele frequencies change because of",
 "o": [
 "artificial selection",
-"natural selection",
 "equilibrium",
+"natural selection",
 "random chance"
 ],
 "a": 3,
@@ -1065,9 +1738,9 @@ const TOPICS = [
 "q": "Genetic drift happens fastest in populations that are",
 "o": [
 "small",
-"not changing",
+"very large",
 "new species",
-"very large"
+"not changing"
 ],
 "a": 0,
 "ex": "Small = chance matters more.",
@@ -1076,12 +1749,12 @@ const TOPICS = [
 {
 "q": "A fox population's red-fur allele goes from 20% to 30%. The population is",
 "o": [
-"shrinking",
 "evolving",
 "growing",
+"shrinking",
 "not evolving"
 ],
-"a": 1,
+"a": 0,
 "ex": "Allele frequencies changed.",
 "s": "u3d-02"
 }
@@ -1114,60 +1787,60 @@ const TOPICS = [
 {
 "q": "Two frog species could interbreed, but one mates in March and the other in May. This is",
 "o": [
+"behavioral isolation",
 "temporal isolation",
 "mechanical isolation",
-"behavioral isolation",
 "habitat isolation"
 ],
-"a": 0,
+"a": 1,
 "ex": "Timing.",
 "s": "u3f-15"
 },
 {
 "q": "Related birds each have a courtship dance that must be done correctly. This barrier is",
 "o": [
+"behavioral, prezygotic",
 "temporal, prezygotic",
-"mechanical, postzygotic",
 "gametic, postzygotic",
-"behavioral, prezygotic"
+"mechanical, postzygotic"
 ],
-"a": 3,
+"a": 0,
 "ex": "Behavior, before fertilization.",
 "s": "u3f-15"
 },
 {
 "q": "In sympatric speciation, new species form",
 "o": [
-"in one year",
+"in the same area",
 "in different areas",
 "only after mass extinction",
-"in the same area"
+"in one year"
 ],
-"a": 3,
+"a": 0,
 "ex": "Sym = same.",
 "s": "u3f-12"
 },
 {
 "q": "Geographic isolation increases differences between two populations because it",
 "o": [
-"prevents interbreeding between them",
+"changes courtship",
 "causes temporal isolation",
 "prevents interbreeding within one",
-"changes courtship"
+"prevents interbreeding between them"
 ],
-"a": 0,
+"a": 3,
 "ex": "No gene flow.",
 "s": "u3f-08"
 },
 {
 "q": "Members of a species",
 "o": [
-"have identical genes",
 "are temporally isolated",
 "mate and produce fertile offspring",
+"have identical genes",
 "are geographically isolated"
 ],
-"a": 2,
+"a": 1,
 "ex": "Species definition.",
 "s": "u3f-07"
 }
@@ -1197,12 +1870,12 @@ const TOPICS = [
 {
 "q": "Use Figure 9. A whale's pelvis and femur are",
 "o": [
-"acquired traits",
-"natural variation",
 "vestigial structures",
+"natural variation",
+"acquired traits",
 "fossils"
 ],
-"a": 2,
+"a": 0,
 "ex": "Reduced, no walking use.",
 "s": "u3c-07",
 "fig": "fig7"
@@ -1211,8 +1884,8 @@ const TOPICS = [
 "q": "A human arm and a bat wing have the same bones in the same order. They are",
 "o": [
 "analogous",
-"acquired",
 "vestigial",
+"acquired",
 "homologous"
 ],
 "a": 3,
@@ -1222,38 +1895,264 @@ const TOPICS = [
 {
 "q": "Similar DNA sequences in two species are evidence of",
 "o": [
+"different anatomy",
 "acquired traits",
 "binomial nomenclature",
-"common ancestry",
-"different anatomy"
+"common ancestry"
 ],
-"a": 2,
+"a": 3,
 "ex": "Shared ancestry.",
 "s": "u3b-05"
 },
 {
 "q": "Fossils show relatedness by",
 "o": [
-"dating mass extinctions",
 "showing gradual changes in traits",
+"showing similar features far apart",
 "showing co-evolution",
-"showing similar features far apart"
+"dating mass extinctions"
 ],
-"a": 1,
+"a": 0,
 "ex": "Transitional forms.",
 "s": "u3c-03"
 },
 {
 "q": "Similar embryo development in related organisms produces",
 "o": [
-"Hox genes",
-"analogous structures",
+"intermediate fossils",
 "homologous structures",
-"intermediate fossils"
+"Hox genes",
+"analogous structures"
 ],
-"a": 2,
+"a": 1,
 "ex": "Same origin.",
 "s": "u3c-09"
+}
+]
+},
+{
+"unit": "u4",
+"id": "energy-basics",
+"title": "What Energy Is",
+"blurb": "Definition of energy, conservation of energy, potential vs. kinetic",
+"slides": [
+"en-02",
+"en-03",
+"en-05"
+],
+"qs": [
+{
+"q": "According to the law of conservation of energy, energy:",
+"o": [
+"is destroyed each time it is used",
+"cannot be created or destroyed, only changed from one form to another",
+"can be recycled through a food chain",
+"is created by producers during photosynthesis"
+],
+"a": 1,
+"ex": "Energy cannot be created or destroyed; it only changes form.",
+"s": "en-02"
+},
+{
+"q": "Which is an example of potential energy?",
+"o": [
+"wind turning a turbine",
+"a rolling soccer ball",
+"a running cheetah",
+"a stretched rubber band"
+],
+"a": 3,
+"ex": "Potential energy = stored energy. The others are motion (kinetic).",
+"s": "en-03"
+},
+{
+"q": "Which is an example of kinetic energy?",
+"o": [
+"wind blowing through trees",
+"a boulder at the top of a cliff",
+"a stretched bow",
+"a sandwich in your lunch"
+],
+"a": 0,
+"ex": "Kinetic energy = energy of motion. Wind is moving air.",
+"s": "en-03"
+},
+{
+"q": "Every time energy changes from one form to another, some of it is given off as:",
+"o": [
+"heat",
+"nuclear energy",
+"light",
+"electrical energy"
+],
+"a": 0,
+"ex": "Every energy change gives off heat.",
+"s": "en-02"
+},
+{
+"q": "Energy is the ability to:",
+"o": [
+"create matter",
+"do work or cause change",
+"make food",
+"produce light only"
+],
+"a": 1,
+"ex": "Energy = the ability to do work or cause change.",
+"s": "en-02"
+},
+{
+"q": "Food energy is measured in:",
+"o": [
+"meters",
+"degrees",
+"grams",
+"Calories (kcal)"
+],
+"a": 3,
+"ex": "Energy is measured in joules (J); food energy in Calories (kcal).",
+"s": "en-02"
+}
+]
+},
+{
+"unit": "u4",
+"id": "energy-forms",
+"title": "Forms of Energy & Energy Changes",
+"blurb": "The six forms of energy; energy changes in order (flashlight, Sun → plant → animal)",
+"slides": [
+"en-04",
+"en-05",
+"en-06",
+"en-07",
+"en-08",
+"en-09"
+],
+"qs": [
+{
+"q": "Which shows the energy changes in a flashlight, in order?",
+"o": [
+"chemical → electrical → light and heat",
+"nuclear → light → chemical",
+"electrical → chemical → light and heat",
+"light → electrical → chemical"
+],
+"a": 0,
+"ex": "Battery (chemical) → wire (electrical) → bulb (light + heat).",
+"s": "en-06"
+},
+{
+"q": "A plant uses sunlight to make glucose during photosynthesis. This energy change is:",
+"o": [
+"light → chemical",
+"chemical → mechanical",
+"heat → chemical",
+"chemical → light"
+],
+"a": 0,
+"ex": "Light energy is stored in the bonds of glucose (chemical).",
+"s": "en-07"
+},
+{
+"q": "A rabbit runs away from a fox using energy from the food it ate. This energy change is:",
+"o": [
+"mechanical → chemical",
+"nuclear → mechanical",
+"chemical → mechanical + heat",
+"light → chemical"
+],
+"a": 2,
+"ex": "Food (chemical) → running (mechanical) + heat.",
+"s": "en-06"
+},
+{
+"q": "Energy stored in the bonds of food and fuel is which form of energy?",
+"o": [
+"chemical",
+"mechanical",
+"electrical",
+"nuclear"
+],
+"a": 0,
+"ex": "Chemical energy is stored in chemical bonds.",
+"s": "en-04"
+},
+{
+"q": "Almost all energy in living things starts as:",
+"o": [
+"light from the Sun",
+"heat from Earth's core",
+"chemical energy in soil",
+"electrical energy"
+],
+"a": 0,
+"ex": "Almost all energy in living things starts as sunlight.",
+"s": "en-07"
+}
+]
+},
+{
+"unit": "u4",
+"id": "levels",
+"title": "Ecology & Levels of Organization",
+"blurb": "Population, community, ecosystem, biotic/abiotic",
+"slides": [
+"en-20",
+"en-21",
+"en-22",
+"en-25",
+"en-26",
+"en-27",
+"en-28"
+],
+"qs": [
+{
+"q": "Which is an ecosystem?",
+"o": [
+"all brook trout in a river",
+"all organisms in a rain forest interacting with soil, water and climate",
+"the plants, animals and fungi of a meadow",
+"one deer and its food"
+],
+"a": 1,
+"ex": "Living + nonliving.",
+"s": "en-25"
+},
+{
+"q": "The study of interactions of organisms with each other and their environment is",
+"o": [
+"health",
+"economy",
+"biology",
+"ecology"
+],
+"a": 3,
+"ex": "Ecology.",
+"s": "en-20"
+},
+{
+"q": "A population is",
+"o": [
+"always uniform in density",
+"many species in one area",
+"living and nonliving things",
+"organisms of the same species in the same area"
+],
+"a": 3,
+"ex": "Same species, same place.",
+"s": "en-21"
+},
+{
+"q": "Which are biotic factors that shape communities?",
+"o": [
+"temperature and water",
+"rain and wind",
+"nutrients and seasons",
+"predation and competition"
+],
+"a": 3,
+"ex": "Biotic = living.",
+"s": "en-22"
 }
 ]
 },
@@ -1275,10 +2174,10 @@ const TOPICS = [
 {
 "q": "An organism that makes its own food is a(n)",
 "o": [
-"heterotroph",
+"detritivore",
 "autotroph",
-"consumer",
-"detritivore"
+"heterotroph",
+"consumer"
 ],
 "a": 1,
 "ex": "Auto = self.",
@@ -1287,22 +2186,22 @@ const TOPICS = [
 {
 "q": "A cow's plant diet makes it a",
 "o": [
-"decomposer",
 "primary consumer",
 "secondary consumer",
+"decomposer",
 "producer"
 ],
-"a": 1,
+"a": 0,
 "ex": "Eats producers.",
 "s": "en-31"
 },
 {
 "q": "In a food web, arrows show",
 "o": [
-"organism size",
+"the predator",
 "the flow of energy",
-"the flow of water",
-"the predator"
+"organism size",
+"the flow of water"
 ],
 "a": 1,
 "ex": "Eaten → eater.",
@@ -1313,9 +2212,9 @@ const TOPICS = [
 "q": "Use Figure 10. Leopard seals are",
 "o": [
 "carnivores",
-"herbivores",
 "producers",
-"omnivores"
+"omnivores",
+"herbivores"
 ],
 "a": 0,
 "ex": "Eat fish and penguins.",
@@ -1325,10 +2224,10 @@ const TOPICS = [
 {
 "q": "Use Figure 10. The highest trophic level is the",
 "o": [
-"algae",
-"killer whales",
 "krill",
-"crabeater seals"
+"killer whales",
+"crabeater seals",
+"algae"
 ],
 "a": 1,
 "ex": "Nothing eats them.",
@@ -1338,12 +2237,12 @@ const TOPICS = [
 {
 "q": "Use Figure 10. Krill are",
 "o": [
-"producers",
 "primary consumers",
-"secondary consumers",
-"decomposers"
+"decomposers",
+"producers",
+"secondary consumers"
 ],
-"a": 1,
+"a": 0,
 "ex": "Eat algae.",
 "s": "en-34",
 "fig": "fig10"
@@ -1353,10 +2252,10 @@ const TOPICS = [
 "o": [
 "primary consumers",
 "tertiary consumers",
-"secondary consumers",
-"producers"
+"producers",
+"secondary consumers"
 ],
-"a": 2,
+"a": 3,
 "ex": "Second level of consumer.",
 "s": "en-34",
 "fig": "fig10"
@@ -1380,12 +2279,12 @@ const TOPICS = [
 {
 "q": "About what percent of producer energy reaches a secondary consumer?",
 "o": [
-"1%",
-"0.1%",
 "10%",
-"90%"
+"90%",
+"1%",
+"0.1%"
 ],
-"a": 0,
+"a": 2,
 "ex": "10% of 10%.",
 "s": "en-38"
 },
@@ -1404,24 +2303,24 @@ const TOPICS = [
 {
 "q": "On land, total biomass is greatest at the",
 "o": [
-"secondary consumers",
-"herbivores",
+"producers",
 "tertiary consumers",
-"producers"
+"herbivores",
+"secondary consumers"
 ],
-"a": 3,
+"a": 0,
 "ex": "Base of the pyramid.",
 "s": "en-36"
 },
 {
 "q": "Phytoplankton capture 250,000 kcal. How much reaches the fish (eating krill)?",
 "o": [
-"250 kcal",
-"2,500 kcal",
 "25,000 kcal",
-"25 kcal"
+"25 kcal",
+"250 kcal",
+"2,500 kcal"
 ],
-"a": 1,
+"a": 3,
 "ex": "250,000 → 25,000 → 2,500.",
 "s": "en-38",
 "fig": "sg5"
@@ -1429,79 +2328,14 @@ const TOPICS = [
 {
 "q": "Chemical energy stored in food is",
 "o": [
-"kinetic energy",
 "mechanical energy",
-"potential energy",
-"fusion energy"
+"fusion energy",
+"kinetic energy",
+"potential energy"
 ],
-"a": 2,
+"a": 3,
 "ex": "Stored = potential.",
 "s": "en-36"
-}
-]
-},
-{
-"unit": "u4",
-"id": "levels",
-"title": "Ecology & Levels of Organization",
-"blurb": "Population, community, ecosystem, biotic/abiotic",
-"slides": [
-"en-20",
-"en-21",
-"en-22",
-"en-25",
-"en-26",
-"en-27",
-"en-28"
-],
-"qs": [
-{
-"q": "Which is an ecosystem?",
-"o": [
-"all organisms in a rain forest interacting with soil, water and climate",
-"the plants, animals and fungi of a meadow",
-"one deer and its food",
-"all brook trout in a river"
-],
-"a": 0,
-"ex": "Living + nonliving.",
-"s": "en-25"
-},
-{
-"q": "The study of interactions of organisms with each other and their environment is",
-"o": [
-"ecology",
-"biology",
-"economy",
-"health"
-],
-"a": 0,
-"ex": "Ecology.",
-"s": "en-20"
-},
-{
-"q": "A population is",
-"o": [
-"many species in one area",
-"living and nonliving things",
-"organisms of the same species in the same area",
-"always uniform in density"
-],
-"a": 2,
-"ex": "Same species, same place.",
-"s": "en-21"
-},
-{
-"q": "Which are biotic factors that shape communities?",
-"o": [
-"temperature and water",
-"predation and competition",
-"rain and wind",
-"nutrients and seasons"
-],
-"a": 1,
-"ex": "Biotic = living.",
-"s": "en-22"
 }
 ]
 },
@@ -1529,32 +2363,32 @@ const TOPICS = [
 {
 "q": "How do matter and energy move through ecosystems?",
 "o": [
+"Energy becomes matter",
 "Matter cycles; energy flows one way and leaves as heat",
-"Matter is used; energy is not",
 "Energy cycles; matter does not",
-"Energy becomes matter"
+"Matter is used; energy is not"
 ],
-"a": 0,
+"a": 1,
 "ex": "Cycle vs. flow.",
 "s": "nc-02"
 },
 {
 "q": "Which cycle has no atmospheric step?",
 "o": [
-"water",
-"phosphorus",
 "carbon",
-"nitrogen"
+"nitrogen",
+"phosphorus",
+"water"
 ],
-"a": 1,
+"a": 2,
 "ex": "Phosphorus: rocks, soil, water.",
 "s": "nc-12"
 },
 {
 "q": "Plants take in nitrogen as",
 "o": [
-"amino acids",
 "nitrous oxide",
+"amino acids",
 "N₂ gas",
 "ammonia and nitrates"
 ],
@@ -1566,11 +2400,11 @@ const TOPICS = [
 "q": "When an organism dies, its nitrogen is",
 "o": [
 "sent straight to the air",
+"never reused",
 "turned into phosphorus",
-"released by decomposers",
-"never reused"
+"released by decomposers"
 ],
-"a": 2,
+"a": 3,
 "ex": "Decomposition.",
 "s": "nc-10"
 },
@@ -1610,22 +2444,22 @@ const TOPICS = [
 "o": [
 "carbon dioxide",
 "methane",
-"N₂",
-"water vapor"
+"water vapor",
+"N₂"
 ],
-"a": 2,
+"a": 3,
 "ex": "N₂ doesn't trap heat.",
 "s": "nc-14"
 },
 {
 "q": "The greenhouse effect is when gases",
 "o": [
-"change with elevation",
 "reflect all sunlight",
 "let sunlight in and trap the heat it becomes",
-"come from animals' body heat"
+"come from animals' body heat",
+"change with elevation"
 ],
-"a": 2,
+"a": 1,
 "ex": "Like greenhouse glass.",
 "s": "nc-14"
 },
@@ -1654,12 +2488,12 @@ const TOPICS = [
 {
 "q": "Which is NOT a greenhouse gas?",
 "o": [
-"nitrous oxide",
-"phosphorus",
 "water vapor",
-"carbon dioxide"
+"carbon dioxide",
+"phosphorus",
+"nitrous oxide"
 ],
-"a": 1,
+"a": 2,
 "ex": "Phosphorus isn't even a gas here.",
 "s": "nc-14"
 }
@@ -1684,34 +2518,34 @@ const TOPICS = [
 {
 "q": "An owl and a hawk both eat mice. Their relationship is",
 "o": [
-"mutualism",
 "competition",
 "predation",
+"mutualism",
 "parasitism"
 ],
-"a": 1,
+"a": 0,
 "ex": "Same resource.",
 "s": "p2a-05"
 },
 {
 "q": "Barnacles ride on a whale without helping or harming it. This is",
 "o": [
+"commensalism",
 "competition",
 "parasitism",
-"mutualism",
-"commensalism"
+"mutualism"
 ],
-"a": 3,
+"a": 0,
 "ex": "+/0.",
 "s": "p2a-06"
 },
 {
 "q": "Bacteria that cause tooth decay have what relationship with humans?",
 "o": [
-"competitive",
+"predatory",
 "mutualistic",
 "parasitic",
-"predatory"
+"competitive"
 ],
 "a": 2,
 "ex": "They benefit, we are harmed.",
@@ -1720,12 +2554,12 @@ const TOPICS = [
 {
 "q": "A tick feeding on a dog's blood is",
 "o": [
-"mutualism",
 "competition",
-"commensalism",
-"parasitism"
+"parasitism",
+"mutualism",
+"commensalism"
 ],
-"a": 3,
+"a": 1,
 "ex": "+/−.",
 "s": "p2a-06"
 },
@@ -1759,52 +2593,158 @@ const TOPICS = [
 {
 "q": "Which succession follows a forest fire?",
 "o": [
-"tertiary",
-"secondary",
+"climax",
 "primary",
-"climax"
+"secondary",
+"tertiary"
 ],
-"a": 1,
+"a": 2,
 "ex": "Soil remains.",
 "s": "p2a-12"
 },
 {
 "q": "Lichens and mosses on bare rock after a lava flow are",
 "o": [
+"pioneer species in secondary succession",
 "predators",
 "a climax community",
-"pioneer species in primary succession",
-"pioneer species in secondary succession"
+"pioneer species in primary succession"
 ],
-"a": 2,
+"a": 3,
 "ex": "Bare rock = primary.",
 "s": "p2a-10"
 },
 {
 "q": "The change over time in Figure 11 is",
 "o": [
-"symbiosis",
-"biodiversity",
 "succession",
+"biodiversity",
+"symbiosis",
 "stability"
 ],
-"a": 2,
+"a": 0,
 "ex": "Pond → forest.",
 "s": "p2a-10",
 "fig": "fig12"
+},
+{
+"q": "Grass and weeds grow back first on an abandoned farm field. This is",
+"o": [
+"primary succession.",
+"a climax community.",
+"secondary succession.",
+"exponential growth."
+],
+"a": 2,
+"ex": "Soil is still there → secondary.",
+"s": "p2a-12"
+},
+{
+"q": "Primary succession usually takes",
+"o": [
+"a few weeks",
+"a few years",
+"thousands of years",
+"one growing season"
+],
+"a": 2,
+"ex": "Very slow – soil must form.",
+"s": "p2a-13"
 }
 ]
 },
 {
 "unit": "u4",
 "id": "climate",
-"title": "Climate & Aquatic Ecosystems",
-"blurb": "Climate factors, climate zones, photic zone, estuaries",
+"title": "Weather & Climate",
+"blurb": "Weather vs. climate, climate factors, climate zones",
 "slides": [
 "p2c-02",
 "p2c-03",
 "p2c-04",
-"p2c-05",
+"p2c-05"
+],
+"qs": [
+{
+"q": "Which does NOT affect climate?",
+"o": [
+"shape and elevation of land",
+"longitude",
+"latitude",
+"winds and ocean currents"
+],
+"a": 1,
+"ex": "Longitude doesn't.",
+"s": "p2c-03"
+},
+{
+"q": "Which climate zone has a moderate angle of sunlight and goes from hot to cold in a year?",
+"o": [
+"arctic",
+"tropical",
+"polar",
+"temperate"
+],
+"a": 3,
+"ex": "Temperate.",
+"s": "p2c-04"
+},
+{
+"q": "Which statement describes climate rather than weather?",
+"o": [
+"It is snowing in Chicago this morning.",
+"Chicago averages about 37 inches of rain a year.",
+"A thunderstorm hit the city last night.",
+"Tomorrow will be windy and cold."
+],
+"a": 1,
+"ex": "Climate = average, year-to-year. Weather = day-to-day.",
+"s": "p2c-02"
+},
+{
+"q": "How is weather different from climate?",
+"o": [
+"Weather is day-to-day conditions; climate is the average conditions.",
+"Weather hardly changes; climate changes many times a day.",
+"Weather depends on location; climate does not.",
+"Weather includes temperature and rain; climate includes only temperature."
+],
+"a": 0,
+"ex": "Weather = day-to-day. Climate = average.",
+"s": "p2c-02"
+},
+{
+"q": "Why are areas near the equator warmer than areas near the poles?",
+"o": [
+"Sunlight strikes the equator most directly.",
+"The equator is closer to the sun.",
+"The equator has more greenhouse gases.",
+"Ocean currents only flow at the equator."
+],
+"a": 0,
+"ex": "Direct sunlight at the equator; low-angle sunlight at the poles.",
+"s": "p2c-04"
+},
+{
+"q": "Warm air rising and cool air sinking produces",
+"o": [
+"ocean upwelling.",
+"local rainfall.",
+"the seasons.",
+"global wind patterns."
+],
+"a": 3,
+"ex": "Rising and sinking air + Earth's rotation → winds.",
+"s": "p2c-05"
+}
+]
+},
+{
+"unit": "u4",
+"id": "aquatic",
+"title": "Aquatic Ecosystems",
+"blurb": "Wetlands, estuaries, photic zone (~200 m), open vs. coastal ocean, chemosynthesis at vents",
+"slides": [
 "p2c-06",
 "p2c-07",
 "p2c-08",
@@ -1814,52 +2754,256 @@ const TOPICS = [
 ],
 "qs": [
 {
-"q": "Which does NOT affect climate?",
-"o": [
-"winds and ocean currents",
-"shape and elevation of land",
-"latitude",
-"longitude"
-],
-"a": 3,
-"ex": "Longitude doesn't.",
-"s": "p2c-03"
-},
-{
-"q": "Which climate zone has a moderate angle of sunlight and goes from hot to cold in a year?",
-"o": [
-"tropical",
-"polar",
-"arctic",
-"temperate"
-],
-"a": 3,
-"ex": "Temperate.",
-"s": "p2c-04"
-},
-{
 "q": "The sunlit ocean layer where photosynthesis happens is the",
 "o": [
+"photic zone",
 "aphotic zone",
 "intertidal zone",
-"benthic zone",
-"photic zone"
+"benthic zone"
 ],
-"a": 3,
+"a": 0,
 "ex": "Photic, 0–200 m.",
 "s": "p2c-07"
 },
 {
 "q": "Where does river water mix with ocean salt water?",
 "o": [
-"the photic zone",
 "the open ocean",
 "an estuary",
-"a freshwater wetland"
+"a freshwater wetland",
+"the photic zone"
 ],
-"a": 2,
+"a": 1,
 "ex": "Estuary.",
 "s": "p2c-10"
+},
+{
+"q": "Below about 200 m in the ocean there is no photosynthesis because",
+"o": [
+"the water is too warm.",
+"there are no nutrients.",
+"sunlight does not reach that deep.",
+"the water is too salty."
+],
+"a": 2,
+"ex": "Photic zone ends at ~200 m.",
+"s": "p2c-07"
+},
+{
+"q": "Near deep-sea hydrothermal vents the producers are",
+"o": [
+"decomposers that eat dead fish.",
+"bacteria that do chemosynthesis.",
+"green plants that do photosynthesis.",
+"algae in the photic zone."
+],
+"a": 1,
+"ex": "No light → chemosynthesis.",
+"s": "p2c-07"
+},
+{
+"q": "One way a freshwater wetland differs from a lake or pond is that",
+"o": [
+"wetlands are salty but lakes are fresh.",
+"wetlands are bird nesting areas but lakes are not.",
+"water flows in a lake but never in a wetland.",
+"water does not always cover a wetland as it does a lake."
+],
+"a": 3,
+"ex": "Wetland: water covers the soil all or part of the year.",
+"s": "p2c-09"
+},
+{
+"q": "The permanently dark layer of the ocean below the photic zone is the",
+"o": [
+"coral reef",
+"aphotic zone",
+"intertidal zone",
+"estuary"
+],
+"a": 1,
+"ex": "Aphotic = no light.",
+"s": "p2c-07"
+}
+]
+},
+{
+"unit": "u4",
+"id": "biomes",
+"title": "Biomes",
+"blurb": "Tundra, taiga, temperate forest, grassland, desert, savanna, tropical dry and rain forests",
+"slides": [
+"p2c-12",
+"p2c-13",
+"p2c-14",
+"p2c-15",
+"p2c-16",
+"p2c-17",
+"p2c-18",
+"p2c-19",
+"p2c-20",
+"p2c-21"
+],
+"qs": [
+{
+"q": "The two factors that most determine a land biome are",
+"o": [
+"longitude and wind",
+"temperature and rainfall",
+"the number of predators and prey",
+"soil color and elevation"
+],
+"a": 1,
+"ex": "See the temperature vs. rainfall graph.",
+"s": "p2c-13"
+},
+{
+"q": "A biome with permafrost, very short summers and few trees is the",
+"o": [
+"savanna",
+"temperate forest",
+"tundra",
+"temperate grassland"
+],
+"a": 2,
+"ex": "Tundra = permafrost.",
+"s": "p2c-21"
+},
+{
+"q": "Spruce and fir trees, long cold winters, and moose and wolves describe the",
+"o": [
+"boreal (coniferous) forest",
+"desert",
+"savanna",
+"tropical dry forest"
+],
+"a": 0,
+"ex": "Boreal forest = taiga.",
+"s": "p2c-20"
+},
+{
+"q": "Which biome has the most rainfall and the most species?",
+"o": [
+"desert",
+"tropical rain forest",
+"tundra",
+"temperate grassland"
+],
+"a": 1,
+"ex": "Hot and wet all year.",
+"s": "p2c-14"
+},
+{
+"q": "A tropical grassland with scattered trees, a long dry season, and zebras and lions is a",
+"o": [
+"tundra",
+"savanna",
+"temperate grassland",
+"boreal forest"
+],
+"a": 1,
+"ex": "Savanna.",
+"s": "p2c-15"
+},
+{
+"q": "Very little rain, hot days and cool nights; cacti; camels and bats. Biome:",
+"o": [
+"tundra",
+"taiga",
+"desert",
+"savanna"
+],
+"a": 2,
+"ex": "Desert: less than 25 cm of rain a year.",
+"s": "p2c-16"
+},
+{
+"type": "label",
+"q": "Click each number and type the biome.",
+"img": "diagrams/biomes.svg",
+"kind": "word",
+"extra": [
+"chaparral",
+"tropical dry forest"
+],
+"blanks": [
+{
+"x": 88.4,
+"y": 11,
+"ans": [
+"tundra"
+],
+"show": "Tundra",
+"tag": "below"
+},
+{
+"x": 88.4,
+"y": 24.1,
+"ans": [
+"tropical rain forest",
+"rain forest",
+"rainforest",
+"tropical rainforest"
+],
+"show": "Tropical Rain Forest",
+"tag": "below"
+},
+{
+"x": 88.4,
+"y": 37.1,
+"ans": [
+"savanna",
+"savannah"
+],
+"show": "Savanna",
+"tag": "below"
+},
+{
+"x": 88.4,
+"y": 50.2,
+"ans": [
+"desert"
+],
+"show": "Desert",
+"tag": "below"
+},
+{
+"x": 88.4,
+"y": 63.2,
+"ans": [
+"temperate grassland",
+"grassland",
+"prairie"
+],
+"show": "Temperate Grassland",
+"tag": "below"
+},
+{
+"x": 88.4,
+"y": 76.3,
+"ans": [
+"temperate forest",
+"temperate deciduous forest",
+"deciduous forest"
+],
+"show": "Temperate Forest",
+"tag": "below"
+},
+{
+"x": 88.4,
+"y": 89.3,
+"ans": [
+"taiga",
+"boreal forest",
+"boreal",
+"coniferous forest"
+],
+"show": "Taiga",
+"tag": "below"
+}
+],
+"ex": "Tundra, rain forest, savanna, desert, grassland, temperate forest, taiga.",
+"s": "p2c-13"
 }
 ]
 },
@@ -1882,22 +3026,22 @@ const TOPICS = [
 {
 "q": "Carrying capacity is",
 "o": [
-"set by dispersion data",
-"stress from limited resources",
 "the largest population an environment can support",
+"stress from limited resources",
+"set by dispersion data",
 "never reached in the ocean"
 ],
-"a": 2,
+"a": 0,
 "ex": "K.",
 "s": "p2b-14"
 },
 {
 "q": "Trees growing only along a river's banks show which dispersion?",
 "o": [
+"random",
 "a mix of all three",
-"uniform",
 "clumped",
-"random"
+"uniform"
 ],
 "a": 2,
 "ex": "Grouped near water.",
@@ -1905,42 +3049,16 @@ const TOPICS = [
 "fig": "fig13"
 },
 {
-"q": "A population that grows faster and faster with no limit shows",
-"o": [
-"logistic growth",
-"zero growth",
-"carrying capacity",
-"exponential growth"
-],
-"a": 3,
-"ex": "J-curve.",
-"s": "p2b-12",
-"fig": "fig16"
-},
-{
 "q": "A deer population rises above K. What happens next?",
 "o": [
 "births increase",
-"keeps growing exponentially",
+"deaths exceed births until it falls near K",
 "K rises to match",
-"deaths exceed births until it falls near K"
-],
-"a": 3,
-"ex": "Overshoot, then decline.",
-"s": "p2b-16"
-},
-{
-"q": "In Figure 12, what is the carrying capacity?",
-"o": [
-"not enough information",
-"2,000",
-"0",
-"1,800"
+"keeps growing exponentially"
 ],
 "a": 1,
-"ex": "Where the curve levels off.",
-"s": "p2b-14",
-"fig": "fig9"
+"ex": "Overshoot, then decline.",
+"s": "p2b-16"
 },
 {
 "q": "In Figure 13, which period shows the fastest growth?",
@@ -1971,12 +3089,12 @@ const TOPICS = [
 {
 "q": "Figure 15 shows bacteria growth. What type of curve?",
 "o": [
-"substantial",
 "linear",
 "exponential",
-"logistic"
+"logistic",
+"substantial"
 ],
-"a": 2,
+"a": 1,
 "ex": "J-shaped.",
 "s": "p2b-12",
 "fig": "fig16"
@@ -2010,20 +3128,20 @@ const TOPICS = [
 {
 "q": "Which is a density-dependent limiting factor?",
 "o": [
-"a flood",
 "competition for food",
 "a drought",
+"a flood",
 "an earthquake"
 ],
-"a": 1,
+"a": 0,
 "ex": "Worse when crowded.",
 "s": "p2b-20"
 },
 {
 "q": "Which helps regulate populations in a density-dependent way?",
 "o": [
-"weather disasters",
 "earthquakes",
+"weather disasters",
 "competition for nutrients",
 "decomposers removing waste"
 ],
@@ -2039,6 +3157,54 @@ const TOPICS = [
 ],
 "a": 1,
 "ex": "Affects any population size.",
+"s": "p2b-20"
+},
+{
+"q": "Which is a density-dependent limiting factor?",
+"o": [
+"a hurricane",
+"a drought",
+"a disease spreading through a crowded herd",
+"a cold winter"
+],
+"a": 2,
+"ex": "Spreads faster when crowded.",
+"s": "p2b-20"
+},
+{
+"q": "A forest fire kills most of the deer in an area, whether there were many deer or few. The fire is a",
+"o": [
+"carrying capacity",
+"biotic factor",
+"density-independent limiting factor",
+"density-dependent limiting factor"
+],
+"a": 2,
+"ex": "Affects any size population.",
+"s": "p2b-20"
+},
+{
+"q": "Which population is least affected by density-dependent factors?",
+"o": [
+"one with high immigration",
+"a large, dense one",
+"a small, scattered one",
+"one with a high birth rate"
+],
+"a": 2,
+"ex": "Low density → little crowding effect.",
+"s": "p2b-20"
+},
+{
+"q": "A mosquito population crashes every winter no matter how large it was. The cause is",
+"o": [
+"a density-dependent limiting factor",
+"a reduction in resources",
+"more predation",
+"a density-independent limiting factor"
+],
+"a": 3,
+"ex": "Weather/seasons = density-independent.",
 "s": "p2b-20"
 }
 ]
@@ -2065,12 +3231,12 @@ const TOPICS = [
 {
 "q": "186 owls live in 62 square miles. Population density?",
 "o": [
-"124 owls per sq mi",
-"0.33 owls per sq mi",
 "3 owls per sq mi",
-"248 owls per sq mi"
+"248 owls per sq mi",
+"0.33 owls per sq mi",
+"124 owls per sq mi"
 ],
-"a": 2,
+"a": 0,
 "ex": "186 ÷ 62 = 3.",
 "s": "p2b-05"
 },
@@ -2089,12 +3255,12 @@ const TOPICS = [
 {
 "q": "There are more adult lizards than before. Best explanation?",
 "o": [
-"lower birth rate",
-"higher death rate",
 "more immigration",
-"more emigration"
+"more emigration",
+"lower birth rate",
+"higher death rate"
 ],
-"a": 2,
+"a": 0,
 "ex": "More moved in.",
 "s": "p2b-08"
 },
@@ -2203,48 +3369,48 @@ const TOPICS = [
 {
 "q": "The agricultural revolution let the human population grow because it",
 "o": [
-"let people move more",
-"created jobs",
 "gave more free time",
-"made food supplies larger and more stable"
+"made food supplies larger and more stable",
+"created jobs",
+"let people move more"
 ],
-"a": 3,
+"a": 1,
 "ex": "More food.",
 "s": "p2b-22"
 },
 {
 "q": "In stage 2 of the demographic transition,",
 "o": [
-"death rates fall but birth rates stay high",
-"both rates high",
+"birth rates fall below death rates",
 "both rates low",
-"birth rates fall below death rates"
+"both rates high",
+"death rates fall but birth rates stay high"
 ],
-"a": 0,
+"a": 3,
 "ex": "Fast growth.",
 "s": "p2b-25"
 },
 {
 "q": "An age-structure diagram with a narrow base and wide middle shows a population that",
 "o": [
+"is in stage 1",
 "may shrink in the future",
 "is growing rapidly",
-"has a very high birth rate",
-"is in stage 1"
+"has a very high birth rate"
 ],
-"a": 0,
+"a": 1,
 "ex": "Few young.",
 "s": "p2b-27"
 },
 {
 "q": "Which population in Figure 17 is decreasing?",
 "o": [
-"II and III",
 "III",
-"II",
-"I"
+"II and III",
+"I",
+"II"
 ],
-"a": 1,
+"a": 0,
 "ex": "Narrow base.",
 "s": "p2b-27",
 "fig": "fig14"

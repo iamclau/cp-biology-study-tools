@@ -13,7 +13,7 @@ Online test-prep tools for my high school CP Biology class. Students choose the 
 | Unit 3 | Evolution | 8 | 126 | [Open](https://iamclau.github.io/cp-biology-study-tools/unit-3/) |
 | Unit 4 Part 1 | Energy & Ecology | 11 | 146 | [Open](https://iamclau.github.io/cp-biology-study-tools/unit-4-part-1/) |
 | Unit 4 Part 2 | Communities, Biomes & Populations | 10 | 151 | [Open](https://iamclau.github.io/cp-biology-study-tools/unit-4-part-2/) |
-| Semester 1 Final | Units 1–4, grouped by unit | 28 | 138 | [Open](https://iamclau.github.io/cp-biology-study-tools/semester-1-final/) |
+| Semester 1 Final | Units 1–4, grouped by unit | 40 | 214 | [Open](https://iamclau.github.io/cp-biology-study-tools/semester-1-final/) |
 
 ## Why I built it
 
